@@ -59,7 +59,7 @@ Projects combine procurement knowledge, economic analysis and technology to addr
 ## 📫 Contact & Portfolio
 
 🌐 [domenicomonteleone.com](https://domenicomonteleone.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/domenico-monteleone/)
+💼 [LinkedIn](https://www.linkedin.com/in/domenicomonteleone/)
 
 ---
 
