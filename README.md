@@ -1,4 +1,4 @@
-![From Complexity to Clarity](./DM_Web_Banner_From_Complexity_to_Clarity_1920x640.webp)
+![From Complexity to Clarity](./images/DM_Web_Banner_From_Complexity_to_Clarity_1920x640.webp)
 
 # Domenico Monteleone
 
