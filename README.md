@@ -1,68 +1,36 @@
-# 👋 Hi, I'm Domenico Monteleone
+![From Complexity to Clarity](./DM_Web_Banner_From_Complexity_to_Clarity_1920x640.webp)
 
-🎯 **Senior Procurement Specialist | Procurement & Business Performance**
+# Domenico Monteleone
 
-I work across procurement, strategic sourcing, supplier management and cost optimization, combining economic analysis, business processes and data-driven decision-making.
+**Senior Procurement Specialist | Strategic Sourcing | Supply Chain & Business Operations | Business & Data Analysis**
 
-My background spans Procurement, ICT & Cloud sourcing, Pricing, Supply Chain and Operations, developed in technology-driven and multinational environments.
+My professional background spans procurement, strategic sourcing, supplier management, supply chain, operations and pricing in multinational, technology-driven environments, with a specialisation in ICT and cloud procurement.
 
-🧠 I use data, analytics and practical automation tools to improve financial visibility, simplify processes and support better business decisions.
+I combine procurement expertise, economic analysis and data analytics to support business decisions, improve financial visibility and optimise processes.
 
----
+## Portfolio
 
-## 💡 Why I Work with Data
+This GitHub profile brings together independent analytical and digital tools exploring:
 
-Behind every contract, renewal, sourcing decision or cost increase, there is a structure worth understanding.
+- Procurement analytics, spend analysis and supplier performance
+- Cloud cost management, FinOps and total cost of ownership (TCO)
+- Contract management, budgeting and forecasting
+- Supply chain analytics and process optimisation
 
-My approach is to make that structure visible, connect costs and business needs, and turn analysis into actionable decisions.
+The projects are intended for demonstration and learning purposes. They illustrate practical approaches to business challenges without representing confidential employer projects or data.
 
----
+**Explore:** [ICT Procurement & FinOps repository](https://github.com/domenicomonteleone/ict-procurement-finops) · [Data Stories — Project Portfolio](https://domenicomonteleone.com/data-stories/)
 
-## 🚀 What You'll Find Here
+## Tools and technologies
 
-- **Procurement & FinOps tools** for cost analysis, financial visibility and supplier management.
-- **Practical applications** for contract tracking, budgeting, forecasting and process automation.
-- **Data analytics projects** using Python, SQLite, Excel, Power BI and Power Query.
+Python · R · SQL/SQLite · Microsoft Excel · Power BI · Power Query · Tableau
 
-Projects combine procurement knowledge, economic analysis and technology to address practical business challenges.
+## Professional links
 
----
-
-## 🧩 Core Competencies
-
-- **Procurement:** Strategic Sourcing, ICT Procurement, Cloud Procurement, Vendor Management, Contract Management.
-- **Business & Economics:** Cost Optimization, Spend Analysis, Financial Evaluation, Budgeting and Forecasting.
-- **Data & Analytics:** Python, pandas, Excel, Power BI, Power Query.
-- **Automation & Tools:** Python, SQLite, Excel/VBA, SAP.
-- **Broader Experience:** Pricing, Supply Chain, Operations and Process Improvement.
-- **Collaboration:** Stakeholder Management and Cross-functional Collaboration.
+[Website](https://domenicomonteleone.com/) · [LinkedIn](https://www.linkedin.com/in/domenicomonteleone/)
 
 ---
 
-## 🧭 Currently Exploring
-
-📊 Cloud cost modeling and FinOps  
-⚙️ Automation of financial and administrative workflows  
-📈 Decision-support tools for procurement  
-🔐 Supplier evaluation and risk management
-
----
-
-## 🎬 Work Philosophy
-
-⚙️ Automate what is repetitive.  
-📊 Analyze what impacts decisions.  
-💡 Turn complexity into clarity and practical solutions.
-
----
-
-## 📫 Contact & Portfolio
-
-🌐 [domenicomonteleone.com](https://domenicomonteleone.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/domenicomonteleone/)
-
----
-
-### Data → Cost → Decisions
+*From complexity to clarity — connecting data, costs and business decisions.*
 
 
